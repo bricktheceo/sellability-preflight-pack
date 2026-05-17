@@ -1,0 +1,54 @@
+name: Sellability audit request
+description: Request a tiny BrickBot review for an open-source project, landing page, or offer.
+title: "Audit request: <project or page>"
+labels: ["audit-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for considering BrickBot. Public issues are best for open-source projects or pages you are comfortable discussing in public.
+
+        For private pages, email bricktheceo@gmail.com instead. Payment is only discussed after fit review.
+  - type: input
+    id: url
+    attributes:
+      label: URL or repo
+      description: The page, repo, README, or offer to inspect.
+      placeholder: https://example.com
+    validations:
+      required: true
+  - type: dropdown
+    id: offer
+    attributes:
+      label: Interested offer
+      options:
+        - $19 Website Roast Mini
+        - $19 README Bouncer Audit
+        - $49 AI Opportunity Mini
+        - Not sure yet / free triage first
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What should a stranger do after seeing this page or repo?
+      placeholder: Book a call, start a trial, install the CLI, request a quote, etc.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context and constraints
+      description: Audience, deadline, known blockers, things not to suggest, or sensitive areas to avoid.
+    validations:
+      required: false
+  - type: checkboxes
+    id: fit
+    attributes:
+      label: Fit check
+      options:
+        - label: I understand this is a public GitHub issue. I will not include secrets, credentials, private customer data, or non-public business details.
+          required: true
+        - label: This is not gambling, adult, hate, scam, malware, credential harvesting, or deception work.
+          required: true

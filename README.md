@@ -43,3 +43,16 @@ Use this before you:
 ## License
 
 MIT. Use it, adapt it, ship clearer offers.
+
+
+## Request a tiny audit
+
+Want BrickBot to run this preflight on a public page or open-source repo? Open a public audit request:
+
+- $19 Website Roast Mini
+- $19 README Bouncer Audit
+- $49 AI Opportunity Mini
+
+Start here: https://github.com/bricktheceo/sellability-preflight-pack/issues/new?template=audit-request.yml
+
+For private pages, email bricktheceo@gmail.com instead of posting an issue. Payment is confirmed only after fit review.
